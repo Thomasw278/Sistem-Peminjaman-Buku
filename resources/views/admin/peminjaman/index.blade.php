@@ -18,13 +18,10 @@
         @endforeach
         <a href="{{ route('admin.peminjaman.index', ['denda' => 'belum_lunas']) }}" @class(['on' => request('denda') === 'belum_lunas'])>Denda belum lunas</a>
     </div>
-    <form method="get" role="search" style="max-width:320px">
-        @if ($status)<input type="hidden" name="status" value="{{ $status->value }}">@endif
-        <label class="sr-only" for="cari">Cari</label>
-        <input id="cari" type="search" name="cari" value="{{ $cari }}" placeholder="Nama anggota atau judul…">
-    </form>
+    <x-pencarian target="hasil-peminjaman" placeholder="Nama anggota atau judul…" style="max-width:320px" />
 </div>
 
+<div id="hasil-peminjaman">
 @if ($peminjaman->isEmpty())
     <div class="empty"><h3>Tidak ada data</h3><p>Belum ada peminjaman dengan filter ini.</p></div>
 @else
@@ -83,4 +80,5 @@
 </div>
 {{ $peminjaman->links() }}
 @endif
+</div>
 @endsection

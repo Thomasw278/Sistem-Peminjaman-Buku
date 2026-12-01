@@ -15,12 +15,7 @@
 </section>
 
 <div class="toolbar">
-    <form method="get" action="{{ route('katalog.index') }}" role="search">
-        @if ($kategori)<input type="hidden" name="kategori" value="{{ $kategori }}">@endif
-        <label class="sr-only" for="cari">Cari judul atau penulis</label>
-        <input id="cari" type="search" name="cari" value="{{ $cari }}" placeholder="Judul atau penulis…">
-        <button class="btn ghost" type="submit">Cari</button>
-    </form>
+    <x-pencarian target="hasil-katalog" placeholder="Judul atau penulis…" />
     <div class="tabs" aria-label="Kategori">
         <a href="{{ route('katalog.index', array_filter(['cari' => $cari])) }}" @class(['on' => ! $kategori])>Semua</a>
         @foreach (\App\Models\Buku::KATEGORI as $kunci => $label)
@@ -29,6 +24,7 @@
     </div>
 </div>
 
+<div id="hasil-katalog">
 @if ($buku->isEmpty())
     <div class="empty">
         <h3>Tidak ada buku yang cocok</h3>
@@ -57,4 +53,5 @@
     </div>
     {{ $buku->links() }}
 @endif
+</div>
 @endsection
