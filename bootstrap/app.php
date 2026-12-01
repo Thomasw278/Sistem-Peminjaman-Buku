@@ -11,7 +11,11 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        //
+        $middleware->alias([
+            'role' => \App\Http\Middleware\EnsureRole::class,
+        ]);
+        $middleware->redirectGuestsTo('/masuk');
+        $middleware->redirectUsersTo(fn ($request) => $request->user()->isAdmin() ? '/admin' : '/pinjaman');
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         //

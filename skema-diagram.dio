@@ -1,0 +1,127 @@
+<mxfile host="65bd71144e">
+    <diagram id="MGgboLGRFp0n-_IJrgWY" name="ERD SPBuku">
+        <mxGraphModel dx="1650" dy="1145" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="800" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="y4vb8CKwycxgRdRq2rM7-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="580" width="1240" x="-100" y="-110" as="geometry"/>
+                </mxCell>
+                <mxCell id="users" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="users" vertex="1">
+                    <mxGeometry height="266" width="250" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="users.id" parent="users" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=5;" value="PK user_id : INT" vertex="1">
+                    <mxGeometry height="26" width="250" y="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="users.name" parent="users" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="name : varchar(255)" vertex="1">
+                    <mxGeometry height="26" width="250" y="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="users.email" parent="users" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="email : varchar(255), unique" vertex="1">
+                    <mxGeometry height="26" width="250" y="84" as="geometry"/>
+                </mxCell>
+                <mxCell id="users.password" parent="users" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="foto_profil : varchar(255)" vertex="1">
+                    <mxGeometry height="26" width="250" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="y4vb8CKwycxgRdRq2rM7-7" parent="users" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="password : varchar(255)" vertex="1">
+                    <mxGeometry height="26" width="250" y="136" as="geometry"/>
+                </mxCell>
+                <mxCell id="users.role" parent="users" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="role : enum(&#39;admin&#39;,&#39;peminjam&#39;)" vertex="1">
+                    <mxGeometry height="26" width="250" y="162" as="geometry"/>
+                </mxCell>
+                <mxCell id="users.no_hp" parent="users" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="no_hp : varchar(20), null" vertex="1">
+                    <mxGeometry height="26" width="250" y="188" as="geometry"/>
+                </mxCell>
+                <mxCell id="users.alamat" parent="users" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="alamat : text, null" vertex="1">
+                    <mxGeometry height="26" width="250" y="214" as="geometry"/>
+                </mxCell>
+                <mxCell id="users.created_at" parent="users" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="created_at / updated_at : timestamp" vertex="1">
+                    <mxGeometry height="26" width="250" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="peminjaman" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;" value="peminjaman" vertex="1">
+                    <mxGeometry height="357" width="250" x="385" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="peminjaman.id" parent="peminjaman" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=5;" value="PK peminjaman_id : INT" vertex="1">
+                    <mxGeometry height="26" width="250" y="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="peminjaman.user_id" parent="peminjaman" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=2;" value="FK  user_id : INT → users.id" vertex="1">
+                    <mxGeometry height="26" width="250" y="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="peminjaman.buku_id" parent="peminjaman" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=2;" value="FK  buku_id :&amp;nbsp;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;INT&lt;/span&gt;&amp;nbsp;→ buku.id" vertex="1">
+                    <mxGeometry height="26" width="250" y="84" as="geometry"/>
+                </mxCell>
+                <mxCell id="peminjaman.tanggal_pinjam" parent="peminjaman" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="tanggal_pinjam : date" vertex="1">
+                    <mxGeometry height="26" width="250" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="peminjaman.tanggal_jatuh_tempo" parent="peminjaman" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="tanggal_jatuh_tempo : date" vertex="1">
+                    <mxGeometry height="26" width="250" y="136" as="geometry"/>
+                </mxCell>
+                <mxCell id="peminjaman.tanggal_kembali" parent="peminjaman" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="tanggal_kembali : date, null" vertex="1">
+                    <mxGeometry height="26" width="250" y="162" as="geometry"/>
+                </mxCell>
+                <mxCell id="peminjaman.status" parent="peminjaman" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="status: enum(&#39;Dipinjam&#39;,&#39;Dikembalikan&#39;,&#39;Tidak Dikembalikan&#39;,&#39;Dikembalikan Terlambat&#39;)" vertex="1">
+                    <mxGeometry height="52" width="250" y="188" as="geometry"/>
+                </mxCell>
+                <mxCell id="peminjaman.denda" parent="peminjaman" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="denda : decimal(10,2), default 0" vertex="1">
+                    <mxGeometry height="26" width="250" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="y4vb8CKwycxgRdRq2rM7-6" parent="peminjaman" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="status_denda : enum(&#39;tidak ada&#39;,&#39;belum lunas&#39;,&#39;lunas&#39;)" vertex="1">
+                    <mxGeometry height="39" width="250" y="266" as="geometry"/>
+                </mxCell>
+                <mxCell id="peminjaman.catatan" parent="peminjaman" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="catatan : text, null" vertex="1">
+                    <mxGeometry height="26" width="250" y="305" as="geometry"/>
+                </mxCell>
+                <mxCell id="peminjaman.created_at" parent="peminjaman" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="created_at / updated_at : timestamp" vertex="1">
+                    <mxGeometry height="26" width="250" y="331" as="geometry"/>
+                </mxCell>
+                <mxCell id="buku" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="buku" vertex="1">
+                    <mxGeometry height="318" width="250" x="770" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="buku.id" parent="buku" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=5;" value="PK buku_id : INT" vertex="1">
+                    <mxGeometry height="26" width="250" y="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="buku.kategori_id" parent="buku" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=2;" value="kategori: enum(&#39;fiksi&#39;,&#39;nonfiksi&#39;)" vertex="1">
+                    <mxGeometry height="26" width="250" y="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="buku.judul" parent="buku" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="judul : varchar(255)" vertex="1">
+                    <mxGeometry height="26" width="250" y="84" as="geometry"/>
+                </mxCell>
+                <mxCell id="buku.penulis" parent="buku" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="penulis : varchar(255)" vertex="1">
+                    <mxGeometry height="26" width="250" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="buku.penerbit" parent="buku" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="penerbit : varchar(255), null" vertex="1">
+                    <mxGeometry height="26" width="250" y="136" as="geometry"/>
+                </mxCell>
+                <mxCell id="y4vb8CKwycxgRdRq2rM7-8" parent="buku" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="cover : varchar(255)" vertex="1">
+                    <mxGeometry height="26" width="250" y="162" as="geometry"/>
+                </mxCell>
+                <mxCell id="buku.tahun_terbit" parent="buku" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="tahun_terbit : year, null" vertex="1">
+                    <mxGeometry height="26" width="250" y="188" as="geometry"/>
+                </mxCell>
+                <mxCell id="buku.stok" parent="buku" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="stok: INT, default 0" vertex="1">
+                    <mxGeometry height="26" width="250" y="214" as="geometry"/>
+                </mxCell>
+                <mxCell id="buku.cover" parent="buku" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="harga_buku: INT" vertex="1">
+                    <mxGeometry height="26" width="250" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="buku.deskripsi" parent="buku" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="deskripsi : text, null" vertex="1">
+                    <mxGeometry height="26" width="250" y="266" as="geometry"/>
+                </mxCell>
+                <mxCell id="buku.created_at" parent="buku" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontStyle=0;" value="created_at / updated_at : timestamp" vertex="1">
+                    <mxGeometry height="26" width="250" y="292" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="peminjaman.user_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERmandOne;startArrow=ERmany;endFill=0;startFill=0;labelBackgroundColor=default;" target="users.id" value="peminjam (1 : N)">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" source="peminjaman.buku_id" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERmandOne;startArrow=ERmany;endFill=0;startFill=0;labelBackgroundColor=default;" target="buku.id" value="dipinjam (1 : N)">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="y4vb8CKwycxgRdRq2rM7-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="" vertex="1">
+                    <mxGeometry height="80" width="560" x="-100" y="-110" as="geometry"/>
+                </mxCell>
+                <mxCell id="title" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;fontColor=light-dark(#f9f5f5, #ededed);" value="Skema Database - Sistem Peminjaman Buku (SPBuku)" vertex="1">
+                    <mxGeometry height="40" width="700" x="-80" y="-90" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
