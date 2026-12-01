@@ -11,13 +11,11 @@
 </header>
 
 <div class="toolbar" style="padding-top:0">
-    <form method="get" role="search">
-        <label class="sr-only" for="cari">Cari</label>
-        <input id="cari" type="search" name="cari" value="{{ $cari }}" placeholder="Judul atau penulis…">
-        <button class="btn ghost" type="submit">Cari</button>
-    </form>
-    <span class="small muted">{{ $buku->total() }} judul</span>
+    <x-pencarian target="hasil-buku" placeholder="Judul atau penulis…" />
 </div>
+
+<div id="hasil-buku">
+<p class="small muted" style="margin-bottom:10px">{{ $buku->total() }} judul{{ $cari ? ' cocok dengan “'.$cari.'”' : '' }}</p>
 
 @if ($buku->isEmpty())
     <div class="empty"><h3>Belum ada buku</h3><p>Tambahkan judul pertama ke koleksi.</p><a class="btn" href="{{ route('admin.buku.create') }}">Tambah buku</a></div>
@@ -57,4 +55,5 @@
 </div>
 {{ $buku->links() }}
 @endif
+</div>
 @endsection
