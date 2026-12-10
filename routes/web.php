@@ -43,5 +43,6 @@ Route::middleware('auth')->group(function () {
         Route::get('/peminjaman', [Admin\PeminjamanController::class, 'index'])->name('peminjaman.index');
         Route::patch('/peminjaman/{peminjaman}/lunas', [Admin\PeminjamanController::class, 'lunasi'])->name('peminjaman.lunasi');
         Route::get('/anggota', [Admin\AnggotaController::class, 'index'])->name('anggota.index');
+        Route::get('/anggota/{id}/riwayat', [Admin\AnggotaController::class, 'riwayat'])->name('anggota.riwayat');
     });
 });
